@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check backend/utils/weekUtils.js)",
+      "Bash(node --check backend/models/Encargado.js)",
+      "Bash(node --check backend/middleware/checkEsEncargado.js)",
+      "Bash(node --check backend/routes/encargadoRoutes.js)",
+      "Bash(node --check backend/routes/solicitudRoutes.js)",
+      "Bash(npx --yes react-scripts build)",
+      "Bash(CI=true npm run build)"
+    ]
+  }
+}
